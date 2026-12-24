@@ -772,8 +772,15 @@ requestAnimationFrame(frame);
   ["play", "pause", "volumechange"].forEach(ev => bgm.addEventListener(ev, () => { if (pageOn()) renderUI(); }));
 
   function enter(){
-    bgm.pause(); bgm.currentTime = 0;
-    firstDone = false; busy = false; removeRecord();
+    busy = false;
+    if (!bgm.paused) {            // 首页正在播放：继续播放，唱片已在唱片机上
+      firstDone = true;
+      placeRecord(bgmIdx);
+      setLid(true); setArm(true); renderUI();
+      return;
+    }
+    bgm.currentTime = 0;
+    firstDone = false; removeRecord();
     setLid(false); setArm(false); renderUI();
   }
   addEventListener("hashchange", () => { if (pageOn()) enter(); });
