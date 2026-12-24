@@ -725,9 +725,20 @@ requestAnimationFrame(frame);
     else if (bgm.paused) resumeMusic(); else pauseMusic();
   });
   document.getElementById("sgStop").addEventListener("click", stopMusic);
-  document.getElementById("sgVolBtn").addEventListener("click", e => { e.stopPropagation(); bgm.muted = !bgm.muted; renderUI(); });
-  volW.addEventListener("pointerenter", () => volW.classList.add("open"));
-  volW.addEventListener("pointerleave", () => volW.classList.remove("open"));
+  let volTimer = 0;
+  document.getElementById("sgVolBtn").addEventListener("click", e => {
+    e.stopPropagation();
+    if (volTimer) {            // 快速点击两次：静音切换
+      clearTimeout(volTimer); volTimer = 0;
+      bgm.muted = !bgm.muted; renderUI();
+      return;
+    }
+    volTimer = setTimeout(() => {   // 单击：显示 / 收起音量条（常驻）
+      volTimer = 0;
+      volW.classList.toggle("open");
+    }, 260);
+  });
+  document.getElementById("sgVolBtn").addEventListener("dblclick", e => e.preventDefault());
   vol.addEventListener("input", () => { bgm.volume = +vol.value; if (bgm.muted) bgm.muted = false; renderUI(); });
 
   // 封面轨道：拖拽、滚轮、点击选歌
@@ -754,7 +765,7 @@ requestAnimationFrame(frame);
   }, { passive: false });
   root.addEventListener("pointermove", e => {
     if (e.clientY > innerHeight * 0.5) root.classList.add("rev");
-    else if (e.clientY < innerHeight * 0.25) root.classList.remove("rev");
+    else if (e.clientY < innerHeight * 0.25) { root.classList.remove("rev"); volW.classList.remove("open"); }
   });
 
   bgm.addEventListener("ended", () => { if (placed !== -1) { placeRecord(bgmIdx); } renderUI(); });
