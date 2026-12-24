@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>吴家和 · 个人作品集</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:#f2f1ec;color:#1b1b1b;-webkit-font-smoothing:antialiased}
+.page{position:fixed;inset:0;display:none;overflow:hidden;background:#f2f1ec;user-select:none}
+.page.active{display:block}
+.topbar{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:flex-start;padding:22px 28px;z-index:300}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links a{color:#555;text-decoration:none;font-size:13px;letter-spacing:.06em;padding:7px 14px;border:1px solid #cdcbc4;border-radius:999px;background:rgba(255,255,255,.7);transition:.2s}
+.links a:hover{background:#1b1b1b;color:#fff;border-color:#1b1b1b}
+.social{position:relative}
+.social>button{font:inherit;font-size:13px;letter-spacing:.06em;padding:8px 16px;border-radius:999px;border:1px solid #1b1b1b;background:#1b1b1b;color:#fff;cursor:pointer}
+.social .pop{position:absolute;right:0;top:calc(100% + 12px);width:320px;background:#fff;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.16);padding:18px;display:none;grid-template-columns:1fr 1fr;gap:14px}
+.social.open .pop{display:grid}
+.social .pop a{text-decoration:none;color:#1b1b1b;text-align:center;font-size:13px}
+.social .pop img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block;margin-bottom:8px;transition:transform .2s}
+.social .pop a:hover img{transform:scale(1.03)}
+.ring{position:absolute;inset:0}
+.it{position:absolute;left:0;top:0;border-radius:10px;overflow:hidden;background:#ddd;box-shadow:0 14px 34px rgba(0,0,0,.14);cursor:pointer;will-change:transform}
+.it img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.it .play{position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center}
+.hero{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none;z-index:5;padding:0 20px}
+.script{font-family:"Great Vibes","Pinyon Script","Brush Script MT",cursive;font-weight:400;font-size:clamp(64px,10vw,148px);line-height:.95;color:#1b1b1b}
+.script span{display:block;font-size:.46em;color:#b5452d;margin-top:.08em}
+.intro{margin-top:26px;font-size:13px;letter-spacing:.18em;color:#333}
+.bio{margin-top:12px;max-width:520px;font-size:14px;line-height:1.85;color:#555}
+.meta{margin-top:14px;font-size:12px;letter-spacing:.04em;color:#888;line-height:1.8}
+.cap{position:absolute;left:28px;bottom:26px;max-width:380px;z-index:300;pointer-events:none}
+.cap .ct{font-size:30px;letter-spacing:.06em;color:#1b1b1b}
+.cap .cd{margin-top:8px;font-size:13px;line-height:1.8;color:#666}
+.cap .ctr{margin-top:12px;font-size:13px;color:#1b1b1b;letter-spacing:.1em}
+.cap .hint{margin-top:6px;font-size:12px;color:#999;letter-spacing:.06em}
+#ov{position:fixed;inset:0;background:rgba(242,241,236,.94);display:none;align-items:center;justify-content:center;z-index:500;cursor:zoom-out}
+#ov.show{display:flex}
+#ov .med{max-width:90vw;max-height:88vh;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.22);animation:pop .35s ease;cursor:default;background:#000}
+@keyframes pop{from{transform:scale(.55);opacity:0}to{transform:none;opacity:1}}
+@media (max-width:760px){.cap{left:16px;bottom:16px}.cap .ct{font-size:22px}.topbar{padding:14px}.links a{font-size:11px;padding:5px 10px}.social .pop{width:260px}}
+</style></head>
+<body>
+<section class="page" id="home">
+ <div class="topbar"><nav class="links" data-pid="home"></nav><div class="social"><button type="button">个人自媒体账号</button><div class="pop"><a href="https://www.xiaohongshu.com/user/profile/6159d7790000000002023261?xsec_token=ABXgsBk8z0sUSxtP11yRyJzWFSDYpKxNdZh1kb0GdnXro%3D&xsec_source=pc_search" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/89cd055a-b04d-42e5-8952-38d2efc19174" alt="小红书"><span>小红书</span></a><a href="https://www.douyin.com/user/MS4wLjABAAAAf4UHYBoIvfSjQwk0d7a2YaxCWuA9DGmluD1LFykc_oVN7oDhXzKOQX_8Tg37Lpsy?from_tab_name=main" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/1ec10fe2-6511-4783-bed9-d862dde714ce" alt="抖音"><span>抖音</span></a></div></div></div>
+ <div class="ring" id="ring-home"></div>
+ <div class="hero">
+  <h1 class="script">Portfolio<span>from Jehhy</span></h1>
+  <p class="intro">吴家和 · 南京财经大学 · 网络与新媒体 · 22 岁</p>
+  <p class="bio">南京财经大学网络与新媒体专业学生，创作涵盖插画绘画、平面设计构成、摄影与短视频剪辑。</p>
+  <p class="meta">专业技能：Pr、Procreate、SAI、MS Office、Access、剪映<br>电话：18958879556 ｜ 邮箱：1574189371@qq.com</p>
+ </div>
+</section>
+<section class="page" id="paint">
+ <div class="topbar"><nav class="links" data-pid="paint"></nav><div class="social"><button type="button">个人自媒体账号</button><div class="pop"><a href="https://www.xiaohongshu.com/user/profile/6159d7790000000002023261?xsec_token=ABXgsBk8z0sUSxtP11yRyJzWFSDYpKxNdZh1kb0GdnXro%3D&xsec_source=pc_search" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/89cd055a-b04d-42e5-8952-38d2efc19174" alt="小红书"><span>小红书</span></a><a href="https://www.douyin.com/user/MS4wLjABAAAAf4UHYBoIvfSjQwk0d7a2YaxCWuA9DGmluD1LFykc_oVN7oDhXzKOQX_8Tg37Lpsy?from_tab_name=main" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/1ec10fe2-6511-4783-bed9-d862dde714ce" alt="抖音"><span>抖音</span></a></div></div></div>
+ <div class="ring" id="ring-paint"></div>
+ <div class="cap"><div class="ct">绘画作品</div><p class="cd">以插画与线稿为主：Q版角色、彩色人物插画、黑白线描与双色版画，关注人物造型与装饰线条。</p><div class="ctr"><span class="cnum">01</span> / <span class="ctot">00</span></div><div class="hint">滚轮切换 · 点击作品放大</div></div>
+</section>
+<section class="page" id="design">
+ <div class="topbar"><nav class="links" data-pid="design"></nav><div class="social"><button type="button">个人自媒体账号</button><div class="pop"><a href="https://www.xiaohongshu.com/user/profile/6159d7790000000002023261?xsec_token=ABXgsBk8z0sUSxtP11yRyJzWFSDYpKxNdZh1kb0GdnXro%3D&xsec_source=pc_search" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/89cd055a-b04d-42e5-8952-38d2efc19174" alt="小红书"><span>小红书</span></a><a href="https://www.douyin.com/user/MS4wLjABAAAAf4UHYBoIvfSjQwk0d7a2YaxCWuA9DGmluD1LFykc_oVN7oDhXzKOQX_8Tg37Lpsy?from_tab_name=main" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/1ec10fe2-6511-4783-bed9-d862dde714ce" alt="抖音"><span>抖音</span></a></div></div></div>
+ <div class="ring" id="ring-design"></div>
+ <div class="cap"><div class="ct">平面设计</div><p class="cd">海报与版式构成：以图形、文字与色块组织画面，强调节奏与对比。</p><div class="ctr"><span class="cnum">01</span> / <span class="ctot">00</span></div><div class="hint">滚轮切换 · 点击作品放大</div></div>
+</section>
+<section class="page" id="photo">
+ <div class="topbar"><nav class="links" data-pid="photo"></nav><div class="social"><button type="button">个人自媒体账号</button><div class="pop"><a href="https://www.xiaohongshu.com/user/profile/6159d7790000000002023261?xsec_token=ABXgsBk8z0sUSxtP11yRyJzWFSDYpKxNdZh1kb0GdnXro%3D&xsec_source=pc_search" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/89cd055a-b04d-42e5-8952-38d2efc19174" alt="小红书"><span>小红书</span></a><a href="https://www.douyin.com/user/MS4wLjABAAAAf4UHYBoIvfSjQwk0d7a2YaxCWuA9DGmluD1LFykc_oVN7oDhXzKOQX_8Tg37Lpsy?from_tab_name=main" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/1ec10fe2-6511-4783-bed9-d862dde714ce" alt="抖音"><span>抖音</span></a></div></div></div>
+ <div class="ring" id="ring-photo"></div>
+ <div class="cap"><div class="ct">摄影作品</div><p class="cd">记录生活与风景：街景、山野草原、雪景与人像，注重光线与色调。</p><div class="ctr"><span class="cnum">01</span> / <span class="ctot">00</span></div><div class="hint">滚轮切换 · 点击作品放大</div></div>
+</section>
+<section class="page" id="video">
+ <div class="topbar"><nav class="links" data-pid="video"></nav><div class="social"><button type="button">个人自媒体账号</button><div class="pop"><a href="https://www.xiaohongshu.com/user/profile/6159d7790000000002023261?xsec_token=ABXgsBk8z0sUSxtP11yRyJzWFSDYpKxNdZh1kb0GdnXro%3D&xsec_source=pc_search" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/89cd055a-b04d-42e5-8952-38d2efc19174" alt="小红书"><span>小红书</span></a><a href="https://www.douyin.com/user/MS4wLjABAAAAf4UHYBoIvfSjQwk0d7a2YaxCWuA9DGmluD1LFykc_oVN7oDhXzKOQX_8Tg37Lpsy?from_tab_name=main" target="_blank" rel="noopener"><img src="https://files.tapnow.plus/api/conversation/storage/uploads/1ec10fe2-6511-4783-bed9-d862dde714ce" alt="抖音"><span>抖音</span></a></div></div></div>
+ <div class="ring" id="ring-video"></div>
+ <div class="cap"><div class="ct">短视频与微电影</div><p class="cd">以影像叙事与动态呈现为主，包括短视频、微电影与二次元同人视频。</p><div class="ctr"><span class="cnum">01</span> / <span class="ctot">00</span></div><div class="hint">滚轮切换 · 点击作品放大</div></div>
+</section>
+<div id="ov"><div id="ovm"></div></div>
+<script>
+const U_BASE = "https://files.tapnow.plus/api/conversation/storage/uploads/";
+const works = {
+  paint: [
+    ["n1","https://files.tapnow.plus/api/conversation/storage/uploads/7de21664-9bb1-4fc4-a4ec-48e86a092d2f"],
+    ["n2","https://files.tapnow.plus/api/conversation/storage/uploads/1f625764-eb6f-416c-81a7-296518908951"],
+    ["n3","https://files.tapnow.plus/api/conversation/storage/uploads/81edbcee-cb4c-47e5-9e0a-1d5d2ee64b69"],
+    ["n4","https://files.tapnow.plus/api/conversation/storage/uploads/7655dac2-9039-4f94-9592-0fae35a51e43"],
+    ["n5","https://files.tapnow.plus/api/conversation/storage/uploads/463d88ad-74f7-4a07-8e75-5d00f3d1efa3"],
+    ["n6","https://files.tapnow.plus/api/conversation/storage/uploads/d5328f2c-5bb0-46b7-bf51-ad802b4d691c"],
+    ["n7","https://files.tapnow.plus/api/conversation/storage/uploads/bdf99ea9-bb98-43dc-899b-40b3e2b62d82"],
+    ["n8","https://files.tapnow.plus/api/conversation/storage/uploads/21ada845-40ea-4b17-84aa-d42422f7341e"],
+    ["n9","https://files.tapnow.plus/api/conversation/storage/uploads/3322c6c5-74cb-4274-87ae-b26d8c723fdb"],
+    ["n10","https://files.tapnow.plus/api/conversation/storage/uploads/d67ff7f9-4a98-4d40-b5fa-371ffd465cdb"],
+    ["n11","https://files.tapnow.plus/api/conversation/storage/uploads/c6f516dd-7e77-4d2f-b979-e35c463b580e"],
+    ["n12","https://files.tapnow.plus/api/conversation/storage/uploads/2fa5984f-dc4c-4dce-81f9-9bb4d13e205f"],
+    ["n13","https://files.tapnow.plus/api/conversation/storage/uploads/941285c6-198b-451a-87ae-64c2bf10e5d7"],
+    ["n14","https://files.tapnow.plus/api/conversation/storage/uploads/9395562c-9e48-44e4-aa8b-09023308fa6c"],
+    ["n15","https://files.tapnow.plus/api/conversation/storage/uploads/606b330b-7fc7-4e1a-9f6e-b2daea8fac3f"],
+    ["n16","https://files.tapnow.plus/api/conversation/storage/uploads/1ecd2a2a-7848-41ae-8fa0-14376bb7d778"],
+    ["n17","https://files.tapnow.plus/api/conversation/storage/uploads/509c079c-2aab-4056-a2a9-3b4a2e6de5ac"],
+    ["n18","https://files.tapnow.plus/api/conversation/storage/uploads/6472ead4-7971-4c55-a508-82e7d272653a"],
+    ["n19","https://files.tapnow.plus/api/conversation/storage/uploads/3ea5e1fb-cfd3-4b24-b8f8-c9f19db1ef7c"],
+    ["n22","https://files.tapnow.plus/api/conversation/storage/uploads/ad38bea6-aeb6-48c9-a328-a1fb46a1c2a3"],
+    ["n25","https://files.tapnow.plus/api/conversation/storage/uploads/0cb5d39a-b5fe-4bf4-b8a9-84aecfdd4ff1"]
+  ],
+  design: [
+    ["n21","https://files.tapnow.plus/api/conversation/storage/uploads/d7f0a621-1461-49c4-b5b7-fc4cf9fbdf9b"],
+    ["n23","https://files.tapnow.plus/api/conversation/storage/uploads/07509de5-f89d-4559-b47d-8ea1a7ea7a48"],
+    ["n24","https://files.tapnow.plus/api/conversation/storage/uploads/f5fba76a-7759-4e35-8441-393084015ee5"]
+  ],
+  photo: [
+    ["n27","https://files.tapnow.plus/api/conversation/storage/uploads/476b594d-3c08-46f0-b1a6-131ebb2cf02c"],
+    ["n28","https://files.tapnow.plus/api/conversation/storage/uploads/9474af9a-1193-418f-8435-613a8329e0e1"],
+    ["n29","https://files.tapnow.plus/api/conversation/storage/uploads/fef6ce59-c597-4da7-b78a-115de3dc4e83"],
+    ["n30","https://files.tapnow.plus/api/conversation/storage/uploads/6a19c9c5-a570-4b3e-94bb-67d7d652f436"],
+    ["n31","https://files.tapnow.plus/api/conversation/storage/uploads/7652ea86-f1d2-4fe3-9628-dc4e2bb1fb5e"],
+    ["n32","https://files.tapnow.plus/api/conversation/storage/uploads/68ab0ee5-6a00-4553-bcc1-078ca3ff95a5"],
+    ["n33","https://files.tapnow.plus/api/conversation/storage/uploads/638dc20c-be6b-4ff0-b945-4d9f6cc670c8"],
+    ["n34","https://files.tapnow.plus/api/conversation/storage/uploads/13313299-1e0d-4cab-a01b-94bd081137cb"],
+    ["n35","https://files.tapnow.plus/api/conversation/storage/uploads/380e4f5c-34fd-4941-aef6-88dda22af3e9"],
+    ["n36","https://files.tapnow.plus/api/conversation/storage/uploads/39e727a1-9f12-4389-994d-eb8c976c914e"]
+  ],
+  video: [
+    ["n39","https://files.tapnow.plus/api/conversation/storage/uploads/3e2ada63-9a37-4340-ac01-66ef1203a83f","video","a92f9183-b4a0-4c1b-971f-574d9dd3b948","视频1：麦当劳微电影广告"],
+    ["n40","https://files.tapnow.plus/api/conversation/storage/uploads/65fd6e6a-bb3a-4a1a-ad58-c4287505eb22","video","ddff6880-620a-4568-b7be-5014f59a1d33","视频2：这个杀手不太冷翻拍"],
+    ["n41","https://files.tapnow.plus/api/conversation/storage/uploads/70533805-53d6-441d-9f8d-97c3ac9ee721","video","1d47b8fd-f4ac-4233-84a1-518cfd14608d","视频3：二次元同人创作短视频"],
+    ["n42","https://files.tapnow.plus/api/conversation/storage/uploads/c589a084-f363-4d51-9f08-0e8053267ae7","video","6125e392-ca9c-4d44-9cb0-0b73a6c76f1d","视频4：二次元同人创作短视频"],
+    ["n43","https://files.tapnow.plus/api/conversation/storage/uploads/d02bc3d1-c058-4579-b0bd-4aae4f84dad3","video","7d7755ee-52ed-4cbc-a736-b9eb54a69d26","视频5：二次元同人创作短视频"],
+    ["n44","https://files.tapnow.plus/api/conversation/storage/uploads/5c1f9660-50e6-4314-8cd8-ba19d2ac0d7a","video","12c51bad-89c4-410d-bb0f-97277754c274","视频6：旅游vlog短视频"],
+    ["n45","https://files.tapnow.plus/api/conversation/storage/uploads/ba6bb791-0939-46e0-8acc-423146246c35","video","d4a135e0-a63b-4460-9553-dc76616266bb","视频7：二次元同人创作短视频"],
+    ["n46","https://files.tapnow.plus/api/conversation/storage/uploads/25316212-b094-41a7-93bd-f72a93f7964c","video","b787974c-319d-43de-9ff9-861f8c9c03d2","视频8：二次元同人创作短视频"],
+    ["new_glider","https://files.tapnow.plus/api/conversation/storage/uploads/4f5654fe-cd7b-4300-bd9a-2b83e68f4a2d","video","2786af08-455e-43e7-95c4-e10dfd4e226a","视频9：滑翔伞vlog短视频"]
+  ]
+};
+works.photo.push(["p_new_1", U_BASE+"fe63a1dc-e8e2-4280-b75e-fb1f005fd295"]);
+works.photo.push(["p_new_2", U_BASE+"cb0fa1be-f04f-451a-8d44-b5328a7ce3bc"]);
+works.photo.push(["p_new_3", U_BASE+"227fd087-da39-40da-888f-2f93b27cefbc"]);
+works.photo.push(["p_new_4", U_BASE+"f3788c2e-9ef2-4c23-b190-c42c46fdc46f"]);
+works.photo.push(["p_new_5", U_BASE+"211b22ce-7ee1-4a1b-a61a-6f9c7f467596"]);
+works.photo.push(["p_new_6", U_BASE+"e6721a0c-3d7f-4225-87e9-5b82f8f06f63"]);
+works.photo.push(["p_new_7", U_BASE+"59809625-f279-4fd7-8050-c29919856769"]);
+works.photo = works.photo; 
+
+const LINKS = [["home","首页"],["paint","绘画作品"],["design","平面设计"],["photo","摄影作品"],["video","短视频与微电影"]];
+const CATNAME = {paint:"绘画作品",design:"平面设计",photo:"摄影作品",video:"短视频与微电影"};
+function norm(cat){
+  return works[cat].map(a => a[2]==="video"
+    ? {kind:"video", id:a[0], src:a[1], poster:U_BASE+a[3], title:a[4], cat}
+    : {kind:"image", id:a[0], src:a[1], cat});
+}
+const LIST = {};
+["paint","design","photo","video"].forEach(c => LIST[c] = norm(c));
+const ALL = [...LIST.paint, ...LIST.design, ...LIST.photo, ...LIST.video];
+const HOME_ITEMS = [];
+for (let k = 0; k < 20; k++) HOME_ITEMS.push(ALL[Math.floor(k * ALL.length / 20)]);
+
+const small = () => innerWidth < 760;
+const HOME_W = () => small() ? 84 : 124, HOME_H = () => small() ? 104 : 154;
+const DRUM_W = () => small() ? 150 : 200, DRUM_H = () => small() ? 200 : 265;
+
+// pages
+const PAGES = ["home","paint","design","photo","video"];
+PAGES.forEach(pid => {
+  const page = document.getElementById(pid);
+  const nav = page.querySelector(".links");
+  LINKS.filter(l => l[0] !== pid || pid === "home" ? l[0] !== pid : false)
+       .forEach(([id,label]) => { const a = document.createElement("a"); a.href = "#"+id; a.textContent = label; nav.appendChild(a); });
+});
+
+function buildNodes(container, items, w, h, sized){
+  return items.map(it => {
+    const d = document.createElement("div");
+    d.className = "it";
+    const im = document.createElement("img");
+    im.src = it.kind === "video" ? it.poster : it.src;
+    im.alt = it.title || it.id; im.loading = "lazy"; im.draggable = false;
+    d.appendChild(im);
+    if (it.kind === "video") { const p = document.createElement("span"); p.className = "play"; p.textContent = "▶"; d.appendChild(p); }
+    d.addEventListener("click", () => { if (dragMoved > 6) return; openOv(it); });
+    container.appendChild(d);
+    return d;
+  });
+}
+
+// overlay
+const ov = document.getElementById("ov"), ovm = document.getElementById("ovm");
+function openOv(it){
+  ovm.innerHTML = "";
+  let m;
+  if (it.kind === "video") { m = document.createElement("video"); m.src = it.src; m.poster = it.poster; m.controls = true; m.autoplay = true; m.playsInline = true; }
+  else { m = document.createElement("img"); m.src = it.src; }
+  m.className = "med";
+  m.addEventListener("click", e => e.stopPropagation());
+  ovm.appendChild(m);
+  ov.classList.add("show");
+}
+function closeOv(){
+  const v = ovm.querySelector("video"); if (v) v.pause();
+  ov.classList.remove("show"); ovm.innerHTML = "";
+}
+ov.addEventListener("click", closeOv);
+addEventListener("keydown", e => { if (e.key === "Escape") closeOv(); });
+
+// social popover
+const soc = document.querySelector(".social");
+document.querySelectorAll(".social>button").forEach(b => b.addEventListener("click", e => { e.stopPropagation(); b.parentElement.classList.toggle("open"); }));
+addEventListener("click", e => { document.querySelectorAll(".social.open").forEach(s => { if (!s.contains(e.target)) s.classList.remove("open"); }); });
+
+// home orbit
+let homeNodes = [], homeAng = 0, homeVel = 0, dragging = false, lastX = 0, dragMoved = 0;
+homeNodes = buildNodes(document.getElementById("ring-home"), HOME_ITEMS);
+const homeEl = document.getElementById("home");
+homeEl.addEventListener("pointerdown", e => { if (ov.classList.contains("show")) return; dragging = true; lastX = e.clientX; dragMoved = 0; });
+addEventListener("pointermove", e => {
+  if (!dragging) return;
+  const dx = e.clientX - lastX; lastX = e.clientX;
+  dragMoved += Math.abs(dx);
+  homeAng += dx * 0.006;
+  homeVel = dx * 0.0009;
+});
+addEventListener("pointerup", () => { dragging = false; });
+
+function homeFrame(dt){
+  if (!dragging) homeAng += 0.00025 * dt;
+  homeAng += homeVel * dt;
+  homeVel *= Math.pow(0.92, dt / 16);
+  const W = innerWidth, H = innerHeight;
+  const rx = Math.min(W * 0.42, 680), ry = Math.min(H * 0.36, 330);
+  const hw = HOME_W(), hh = HOME_H(), N = homeNodes.length;
+  homeNodes.forEach((n, i) => {
+    const a = homeAng + i * 2 * Math.PI / N;
+    const x = W/2 + rx * Math.cos(a), y = H/2 + ry * Math.sin(a);
+    const dep = (Math.sin(a) + 1) / 2;
+    const s = 0.62 + 0.42 * dep;
+    n.style.width = hw + "px"; n.style.height = hh + "px";
+    n.style.transform = `translate(${x - hw/2}px,${y - hh/2}px) scale(${s.toFixed(3)})`;
+    n.style.zIndex = Math.round(dep * 100) + 1;
+    n.style.opacity = (0.5 + 0.5 * dep).toFixed(2);
+  });
+}
+
+// works drum (ring with wheel steps)
+const drums = {};
+["paint","design","photo","video"].forEach(pid => {
+  const nodes = buildNodes(document.getElementById("ring-"+pid), LIST[pid]);
+  drums[pid] = { nodes, base: 0, cur: 0, phase: 0, last: 0 };
+  document.querySelector("#"+pid+" .ctot").textContent = String(LIST[pid].length).padStart(2,"0");
+});
+function drumFrame(pid, dt){
+  const st = drums[pid], N = st.nodes.length; if (!N) return;
+  st.phase += 0.00012 * dt;
+  st.cur += (st.base - st.cur) * Math.min(1, dt * 0.008);
+  const off = st.cur + st.phase;
+  const W = innerWidth, H = innerHeight;
+  const R = Math.min(W * 0.4, 640), D = 2400, cx = W/2, cy = H * 0.46, tilt = 0.24;
+  const dw = DRUM_W(), dh = DRUM_H();
+  st.nodes.forEach((n, i) => {
+    let k = i - off; k = ((k % N) + N) % N; if (k > N/2) k -= N;
+    const th = 2 * Math.PI * k / N;
+    const X = R * Math.sin(th), Z = R * Math.cos(th), Y = Z * tilt;
+    const p = D / (D - Z);
+    const s = p * 0.8;
+    const t = (Z + R) / (2 * R);
+    n.style.width = dw + "px"; n.style.height = dh + "px";
+    n.style.transform = `translate(${cx + X*p - dw/2}px,${cy + Y*p - dh/2}px) scale(${s.toFixed(3)})`;
+    n.style.zIndex = Math.round(Z) + 1000;
+    n.style.opacity = (0.3 + 0.7 * t).toFixed(2);
+  });
+  const front = ((Math.round(off) % N) + N) % N;
+  const cnum = document.querySelector("#"+pid+" .cnum");
+  if (cnum) cnum.textContent = String(front + 1).padStart(2, "0");
+}
+
+// wheel: one item per scroll step on works pages
+let lastWheel = 0;
+addEventListener("wheel", e => {
+  const pid = pageId();
+  if (pid === "home" || ov.classList.contains("show")) return;
+  e.preventDefault();
+  if (Math.abs(e.deltaY) < 4) return;
+  const now = performance.now();
+  if (now - lastWheel < 450) return;
+  lastWheel = now;
+  drums[pid].base += Math.sign(e.deltaY);
+}, { passive: false });
+addEventListener("keydown", e => {
+  const pid = pageId(); if (pid === "home" || ov.classList.contains("show")) return;
+  if (e.key === "ArrowDown") drums[pid].base += 1;
+  if (e.key === "ArrowUp") drums[pid].base -= 1;
+});
+
+// routing
+function pageId(){ const id = (location.hash || "#home").slice(1); return PAGES.includes(id) ? id : "home"; }
+function show(){
+  const id = pageId();
+  document.querySelectorAll(".page").forEach(p => p.classList.toggle("active", p.id === id));
+  closeOv();
+}
+addEventListener("hashchange", show);
+show();
+
+// frame loop
+let last = performance.now();
+function frame(now){
+  const dt = Math.min(64, now - last); last = now;
+  const pid = pageId();
+  if (pid === "home") homeFrame(dt); else drumFrame(pid, dt);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body></html>
